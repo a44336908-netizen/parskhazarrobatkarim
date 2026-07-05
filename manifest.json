@@ -1,0 +1,25 @@
+{
+  "name": "Pars Khazar",
+  "short_name": "Pars Khazar",
+  "start_url": "./index.php",
+  "display": "standalone",
+  "description": "نمایندگی پارس خزر رباط کریم",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "scope": "./",
+  "icons": [
+    {
+      "src": "icon-2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
